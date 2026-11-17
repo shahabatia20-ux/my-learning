@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int main(void) 
+int main(void)
 {
     float a, b, c, average;
 

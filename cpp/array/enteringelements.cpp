@@ -1,19 +1,21 @@
 #include <iostream>
 using namespace std;
 
-int main(void) 
+int main(void)
 {
     int arr[5];
 
     cout << "Enter five numbers: ";
 
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 5; i++)
+    {
         cin >> arr[i];
     }
 
-    cout << "Reversed array: ";
+    cout << "Array elements: ";
 
-    for (int i = 4; i >= 0; i--) {
+    for (int i = 0; i < 5; i++)
+    {
         cout << arr[i] << " ";
     }
 
