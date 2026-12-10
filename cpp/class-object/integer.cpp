@@ -2,26 +2,35 @@
 
 using namespace std;
 
-class sum
+class integer
 {
 private:
-    int a, b;
-
+    int i;
 public:
-    void add()
+    void set(int i)
     {
-        cout << "Enter a number: ";
-        cin >> a;
-        cout << "Enter an number: ";
-        cin >> b;
-        int c = a + b;
-        cout << "The sum is " << c;
+        this->i = i;
+    }
+
+    int get()
+    {
+        return i;
+    }
+
+    integer operator+(integer& x)
+    {
+        integer sum;
+        sum.i = i + x.i;
+        return sum;
     }
 };
 
 int main(void)
 {
-    sum s;
-    s.add();
+    integer a, b, c;
+    a.set(10);
+    b.set(20);
+    c = a + b;
+    cout << "c = " << c.get();
     return 0;
 }
